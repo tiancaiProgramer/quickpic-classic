@@ -2,6 +2,12 @@
 
 版本格式为 `4.5.2-rN`：基础版本保持 4.5.2，`rN` 区分怀旧版的公开迭代。每次更新建立独立标签和 Release，保留旧版。
 
+## [4.5.2-r3](https://github.com/tiancaiProgramer/quickpic-classic/releases/tag/v4.5.2-r3) · 2026-12-08
+
+内部安装编号为 99999219。正式版采用新签名，旧签名用户请先备份应用数据，再卸载旧版并安装 r3。共存版可以保留。
+
+- 快传支持 Wi‑Fi 直连、按批次大小自动选路、进度显示和中断后的临时文件清理。详见[本版发布说明](https://github.com/tiancaiProgramer/quickpic-classic/releases/tag/v4.5.2-r3)。
+
 ## [4.5.2-r2](https://github.com/tiancaiProgramer/quickpic-classic/releases/tag/v4.5.2-r2) · 2026-10-28
 
 内部安装编号：99999207。
