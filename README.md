@@ -4,12 +4,12 @@
 
 ## 下载
 
-前往 [最新发布页](https://github.com/tiancaiProgramer/quickpic-classic/releases/latest) 下载 **QuickPicClassic-4.5.2-r7.apk**。
+前往 [最新发布页](https://github.com/tiancaiProgramer/quickpic-classic/releases/latest) 下载 **QuickPicClassic-4.5.2-r10.apk**。
 
 - 应用名称：快图怀旧版
-- 显示版本：4.5.2-r7
-- 本次更新日期：2026-12-08
-- 内部安装编号：99999229
+- 显示版本：4.5.2-r10
+- 本次更新日期：2026-12-09
+- 内部安装编号：99999235
 - 包名：`com.alensw.PicFolder`
 - 最低 Android 版本：Android 7.0（API 24）
 - 目标 API：28
@@ -17,7 +17,7 @@
 
 ## 版本与更新记录
 
-本次发布为 **4.5.2-r7**。快传右上角的「⋮ → 传输方式」可选直连优先或自动选择，发送前会检查所选文件，避免空任务或漏发。r7 沿用 r3 起的正式版签名。详见[发布说明](RELEASE_NOTES.md)和[更新记录](CHANGELOG.md)。
+本次发布为 **4.5.2-r10**。快传更早发起首轮 Wi-Fi 直连扫描，支持在超级岛查看待机状态和整批收发进度。r10 沿用 r3 起的正式版签名。详见[发布说明](RELEASE_NOTES.md)和[更新记录](CHANGELOG.md)。
 
 ## 功能与调整
 
@@ -43,7 +43,7 @@
 
 ## 安装与兼容
 
-正式包名沿用 `com.alensw.PicFolder`，r3 启用新签名。同签名正式版可覆盖升级。r2 或更早的旧签名正式版请先备份，再卸载旧版并安装 r7。共存版使用独立包名，可与 r7 同时安装。
+正式包名沿用 `com.alensw.PicFolder`，r3 启用新签名。同签名正式版可覆盖升级。r2 或更早的旧签名正式版请先备份，再卸载旧版并安装 r10。共存版使用独立包名，可与 r10 同时安装。
 
 浏览媒体需要照片、视频或存储权限。使用直连时，请开启 Wi‑Fi，并按系统提示允许位置或附近设备权限。
 

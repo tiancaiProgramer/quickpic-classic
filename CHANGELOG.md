@@ -2,6 +2,12 @@
 
 版本格式为 `4.5.2-rN`：基础版本保持 4.5.2，`rN` 区分怀旧版的公开迭代。每次更新建立独立标签和 Release，保留旧版。
 
+## [4.5.2-r10](https://github.com/tiancaiProgramer/quickpic-classic/releases/tag/v4.5.2-r10) · 2026-12-09
+
+- 快传服务和直连发现注册就绪后，立即开始首次扫描。自动选择与直连优先均适用。
+- 新增超级岛待机提示、发送和接收进度，使用同一条静默通知。
+- 正式包沿用 r3 签名，内部安装编号为 99999235。
+
 ## [4.5.2-r7](https://github.com/tiancaiProgramer/quickpic-classic/releases/tag/v4.5.2-r7) · 2026-12-08
 
 - 快传右上角新增「传输方式」。可选直连优先，或按批次总大小自动选路（64 MiB 为阈值）。
